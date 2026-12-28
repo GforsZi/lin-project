@@ -1,7 +1,3 @@
-# Portfolio
-
-Personal portfolio website (Givaldi Gumelar Setiawan) — built with Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS v4, shadcn/ui, and Prisma 7 + Supabase (PostgreSQL).
-
 ## Quick Start
 
 ```bash
@@ -29,15 +25,6 @@ pnpm dev               # http://localhost:3000
 | `pnpm db:seed` | Populate sample data |
 | `pnpm db:studio` | Open Prisma Studio |
 | `pnpm dlx shadcn@latest add <name>` | Add shadcn/ui component |
-
-## Editing Content
-
-Content is served via the `lib/data.ts` data layer. If the database is empty or not configured, the page automatically uses fallback data in `content/site.ts` — so the site runs and looks complete even without a database.
-
-- **Fallback data & site text** (name, navbar, social media, projects, skills, experience, certificates): `content/site.ts`
-- **Data getters**: `lib/data.ts`
-- **Database schema**: `prisma/schema.prisma`
-- **Section components**: `components/sections/`
 
 ## Structure
 
